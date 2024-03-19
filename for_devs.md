@@ -1,19 +1,23 @@
--   [1. Identify the “Attribute type” of the
-    data](#identify-the-attribute-type-of-the-data)
--   [2. Create a Google spreadsheet](#create-a-google-spreadsheet)
-    -   [The data must be downloaded through an
-        API](#the-data-must-be-downloaded-through-an-api)
--   [3. Generate a csv file in the right format that can be uploaded to
-    the](#generate-a-csv-file-in-the-right-format-that-can-be-uploaded-to-the)
--   [4. Add Information about Attrubute and
-    source](#add-information-about-attrubute-and-source)
--   [5. Add/Modify code in packages as necessary to import the new data
-    in the right format through the physiologies
-    function.](#addmodify-code-in-packages-as-necessary-to-import-the-new-data-in-the-right-format-through-the-physiologies-function.)
--   [6. Run 10-fold validation](#run-10-fold-validation)
--   [7. Run bugphyzzExports.](#run-bugphyzzexports.)
--   [Curated spreadsheets](#curated-spreadsheets)
--   [Through and API](#through-and-api)
+For curators: adding a new dataset to bugphyzz
+================
+March 19, 2024
+
+- [1. Identify the “Attribute type” of the
+  data](#1-identify-the-attribute-type-of-the-data)
+- [2. Create a Google spreadsheet](#2-create-a-google-spreadsheet)
+  - [The data must be downloaded through an
+    API](#the-data-must-be-downloaded-through-an-api)
+- [3. Generate a csv file in the right format that can be uploaded to
+  the](#3-generate-a-csv-file-in-the-right-format-that-can-be-uploaded-to-the)
+- [4. Add Information about Attrubute and
+  source](#4-add-information-about-attrubute-and-source)
+- [5. Add/Modify code in packages as necessary to import the new data in
+  the right format through the physiologies
+  function.](#5-addmodify-code-in-packages-as-necessary-to-import-the-new-data-in-the-right-format-through-the-physiologies-function)
+- [6. Run 10-fold validation](#6-run-10-fold-validation)
+- [7. Run bugphyzzExports.](#7-run-bugphyzzexports)
+- [Curated spreadsheets](#curated-spreadsheets)
+- [Through and API](#through-and-api)
 
 ## 1. Identify the “Attribute type” of the data
 
@@ -97,8 +101,8 @@ client to download and format the data. Upload the output to the drive.
 5.  Run the [sysdata.R]() script to add full taxonomy, including parent
     ranks, to each taxon with taxid.
 6.  Add and commit changes.
-7.  Create a pull request and ask for a review –&gt;&gt; name here who
-    could be those reviewers &lt;&lt;–.
+7.  Create a pull request and ask for a review –\>\> name here who could
+    be those reviewers \<\<–.
 
 The changes will be checked with the unit tests. Changes might be
 requested. For example, adding values to the [attributes.tsv]() file if

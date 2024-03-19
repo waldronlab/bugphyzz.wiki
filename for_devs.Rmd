@@ -1,8 +1,9 @@
 ---
 title: "For curators: adding a new dataset to bugphyzz"
 output:
-  rmarkdown::md_document:
+  rmarkdown::github_document:
     toc: true
+date: "`r format(Sys.time(), '%B %d, %Y')`"
 ---
 
 ```{r, include = FALSE}
