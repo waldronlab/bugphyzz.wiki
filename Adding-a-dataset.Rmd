@@ -1,5 +1,5 @@
 ---
-title: "For curators: adding a new dataset to bugphyzz"
+title: "For Curators and Developers: Adding a New Dataset to bugphyzz"
 output:
   rmarkdown::github_document:
     toc: true

@@ -1,4 +1,4 @@
-For curators: adding a new dataset to bugphyzz
+For Curators and Developers: Adding a New Dataset to bugphyzz
 ================
 March 19, 2024
 
